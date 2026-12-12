@@ -1,6 +1,6 @@
 package systemcalendar
 
-import "github.com/phd-kerger/gbfs-go-adapter/models/v2.3/header"
+import "github.com/phd-kerger/gbfs-go-adapter/models/v2.0/header"
 
 // Describes the operating calendar for a system.
 type SystemCalendar struct {

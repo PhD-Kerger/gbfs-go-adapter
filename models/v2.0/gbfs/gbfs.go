@@ -2,7 +2,7 @@ package gbfs
 
 import (
 	"github.com/phd-kerger/gbfs-go-adapter/common"
-	"github.com/phd-kerger/gbfs-go-adapter/models/v2.3/header"
+	"github.com/phd-kerger/gbfs-go-adapter/models/v2.0/header"
 )
 
 // Auto-discovery file that links to all of the other files published by the system.

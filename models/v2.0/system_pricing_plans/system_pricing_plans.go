@@ -2,7 +2,7 @@ package system_pricing_plans
 
 import (
 	"github.com/phd-kerger/gbfs-go-adapter/common"
-	"github.com/phd-kerger/gbfs-go-adapter/models/v2.3/header"
+	"github.com/phd-kerger/gbfs-go-adapter/models/v2.0/header"
 )
 
 // Describes the pricing schemes of the system.
@@ -26,23 +26,12 @@ type Plan struct {
 	IsTaxable bool `json:"is_taxable"`
 	// Name of this pricing plan.
 	Name string `json:"name"`
-	// Array of segments when the price is a function of distance travelled, displayed in
-	// kilometers (added in v2.2)
-	PerKMPricing []common.PerKMPricing `json:"per_km_pricing,omitempty"`
-	// Array of segments when the price is a function of time travelled, displayed in minutes
-	// (added in v2.2)
-	PerMinPricing []common.PerMinPricing `json:"per_min_pricing,omitempty"`
 	// Identifier of a pricing plan in the system.
 	PlanID common.ID `json:"plan_id"`
 	// Fare price. The specification states that it can either be a float OR a string. As this is not
 	// compatible with the Go language, we use a float64 type here as thios is the only allowed type
 	// starting from v3.0.
 	Price float64 `json:"price"`
-	// Is there currently an increase in price in response to increased demand in this pricing plan?
-	// If this field is empty, it means there is no surge pricing in effect. (added in v2.2)
-	// true - Surge pricing is in effect.
-	// false - Surge pricing is not in effect.
-	SurgePricing *bool `json:"surge_pricing,omitempty"`
 	// URL where the customer can learn more about this pricing plan.
 	URL *common.URL `json:"url,omitempty"`
 }

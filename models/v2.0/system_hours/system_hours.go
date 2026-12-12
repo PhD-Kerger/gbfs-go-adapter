@@ -2,7 +2,7 @@ package systemhours
 
 import (
 	"github.com/phd-kerger/gbfs-go-adapter/common"
-	"github.com/phd-kerger/gbfs-go-adapter/models/v2.3/header"
+	"github.com/phd-kerger/gbfs-go-adapter/models/v2.0/header"
 )
 
 // Describes the system hours of operation.

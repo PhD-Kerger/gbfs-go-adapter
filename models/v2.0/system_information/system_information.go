@@ -2,7 +2,7 @@ package system_information
 
 import (
 	"github.com/phd-kerger/gbfs-go-adapter/common"
-	"github.com/phd-kerger/gbfs-go-adapter/models/v2.3/header"
+	"github.com/phd-kerger/gbfs-go-adapter/models/v2.0/header"
 )
 
 // Details including system operator, system location, year implemented, URL, contact info,
@@ -15,8 +15,6 @@ type SystemInformation struct {
 
 // Response data in the form of name:value pairs.
 type Data struct {
-	// An object where each key defines one of the items listed below (added in v2.3-RC).
-	BrandAssets *common.BrandAssets `json:"brand_assets,omitempty"`
 	// This OPTIONAL field SHOULD contain a single contact email address actively monitored by the operator’s
 	// customer service department. This email address SHOULD be a direct contact point where riders can reach
 	// a customer service representative.
@@ -31,25 +29,18 @@ type Data struct {
 	LicenseURL *common.URL `json:"license_url,omitempty"`
 	// Name of the system to be displayed to customers.
 	Name string `json:"name"`
-	// Hours and dates of operation for the system in OSM opening_hours format. (added in v3.0)
-	OpeningHours string `json:"opening_hours"`
 	// Name of the operator.
 	Operator *string `json:"operator,omitempty"`
 	// This OPTIONAL field SHOULD contain a single voice telephone number for the specified system’s customer service department.
 	// It can and SHOULD contain punctuation marks to group the digits of the number. Dialable text
 	// (for example, Capital Bikeshare’s "877-430-BIKE") is permitted, but the field MUST NOT contain any other descriptive text.
 	PhoneNumber *common.PhoneNumber `json:"phone_number,omitempty"`
-	// The date that the privacy policy provided at privacy_url was last updated (added in
-	// v2.3-RC).
-	PrivacyLastUpdated *string `json:"privacy_last_updated,omitempty"`
-	// A fully qualified URL pointing to the privacy policy for the service (added in v2.3-RC)
-	PrivacyURL *common.URL `json:"privacy_url,omitempty"`
 	// URL where a customer can purchase a membership.
 	PurchaseURL *common.URL `json:"purchase_url,omitempty"`
 	// Contains rental app information in the android and ios JSON objects (added in v1.1).
 	RentalApps *common.RentalApps `json:"rental_apps,omitempty"`
 	// Optional abbreviation for a system.
-	ShortName string `json:"short_name,omitempty"`
+	ShortName *string `json:"short_name,omitempty"`
 	// Date that the system began operations.
 	StartDate *common.Date `json:"start_date,omitempty"`
 	// This is a globally unique identifier for the vehicle share system. It is up to the publisher of the feed
@@ -58,11 +49,6 @@ type Data struct {
 	// in which vehicles are operated SHOULD have its own system_id. System IDs SHOULD be recognizable as belonging
 	// to a particular system - for example, bcycle_austin or biketown_pdx - as opposed to random strings.
 	SystemID common.ID `json:"system_id"`
-	// The date that the terms of service provided at terms_url were last updated (added in
-	// v2.3-RC)
-	TermsLastUpdated *common.Date `json:"terms_last_updated,omitempty"`
-	// A fully qualified URL pointing to the terms of service (added in v2.3-RC)
-	TermsURL *common.URL `json:"terms_url,omitempty"`
 	// The time zone where the system is located.
 	Timezone common.Timezone `json:"timezone"`
 	// The URL of the vehicle share system.
