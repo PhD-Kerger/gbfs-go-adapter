@@ -41,6 +41,16 @@ const (
 	Paypass       RentalMethod = "paypass"
 	Phone         RentalMethod = "phone"
 	Transitcard   RentalMethod = "transitcard"
+
+	// Uppercase values used prior to v2.1:
+	ACCOUNTNUMBER RentalMethod = "ACCOUNTNUMBER"
+	ANDROIDPAY    RentalMethod = "ANDROIDPAY"
+	APPLEPAY      RentalMethod = "APPLEPAY"
+	CREDITCARD    RentalMethod = "CREDITCARD"
+	KEY           RentalMethod = "KEY"
+	PAYPASS       RentalMethod = "PAYPASS"
+	PHONE         RentalMethod = "PHONE"
+	TRANSITCARD   RentalMethod = "TRANSITCARD"
 )
 
 // Enumeration of vehicle equipment provided by the operator in addition to the accessories already provided in the vehicle
@@ -68,6 +78,12 @@ const (
 	StationClosure Type = "station_closure"
 	StationMove    Type = "station_move"
 	SystemClosure  Type = "system_closure"
+
+	// Uppercase values used prior to v2.1:
+	OTHER_TYPE      Type = "OTHER"
+	STATION_CLOSURE Type = "STATION_CLOSURE"
+	STATION_MOVE    Type = "STATION_MOVE"
+	SYSTEM_CLOSURE  Type = "SYSTEM_CLOSURE"
 )
 
 // Enumeration of all valid user types as defined in the GBFS specification.

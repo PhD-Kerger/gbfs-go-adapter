@@ -1,0 +1,31 @@
+{
+  "last_updated": 1609866247,
+  "ttl": 0,
+  "version": "2.0",
+  "data": {
+    "stations": [
+      {
+        "station_id": "pga",
+        "name": "Parking garage A",
+        "short_name": "PGA",
+        "lat": 12.345678,
+        "lon": 45.678901,
+        "address": "123 Main Street",
+        "cross_street": "First Avenue",
+        "region_id": "reg1",
+        "post_code": "12345",
+        "rental_methods": [
+          "KEY",
+          "CREDITCARD",
+          "PHONE"
+        ],
+        "capacity": 16,
+        "rental_uris": {
+          "android": "https://www.example.com/app?sid=pga&platform=android",
+          "ios": "https://www.example.com/app?sid=pga&platform=ios",
+          "web": "https://www.example.com/stations/pga"
+        }
+      }
+    ]
+  }
+}

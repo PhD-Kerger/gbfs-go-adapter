@@ -11,6 +11,9 @@ import (
 
 // Test fixture path constants for different GBFS versions
 const (
+	TestFixturesV20    = "../testFixtures/v2.0/"
+	TestFixturesV21    = "../testFixtures/v2.1/"
+	TestFixturesV22    = "../testFixtures/v2.2/"
 	TestFixturesV23    = "../testFixtures/v2.3/"
 	TestFixturesV30    = "../testFixtures/v3.0/"
 	TestFixturesV31RC  = "../testFixtures/v3.1-RC/"

@@ -1,11 +1,11 @@
 # GBFS Go JSON Schema and Language Bindings
 
-This repository provides JSON Schema definitions and Go language bindings for the General Bikeshare Feed Specification (GBFS). It extends the original GBFS JSON Schema maintained by MobilityData to support all versions of the GBFS specification.
+This repository provides JSON Schema definitions and Go language bindings for the General Bikeshare Feed Specification (GBFS), supporting versions 2.0, 2.1, 2.2, 2.3, 3.0, and 3.1-RC3.
 
 ## Features
 
-- Comprehensive JSON Schema definitions for all GBFS versions.
-- Go language bindings for easy integration with Go applications.
+- Comprehensive JSON Schema definitions for GBFS v2.0, v2.1, v2.2, v2.3, v3.0, and v3.1-RC3.
+- Go language bindings structured incrementally across minor versions (`v2.0` -> `v2.1` -> `v2.2` -> `v2.3`, and `v3.0` -> `v3.1-RC3`).
 
 ## Installation
 
@@ -18,8 +18,8 @@ cd gbfs-go-adapter
 
 or you can use our Go module directly by adding it to your `go.mod` file:
 
-```bashgo
-require github.com/PhDKerger/gbfs-go-adapter v0.5.0
+```bash
+require github.com/PhDKerger/gbfs-go-adapter v0.6.0
 ```
 
 ## Usage

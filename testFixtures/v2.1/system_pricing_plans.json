@@ -1,0 +1,18 @@
+{
+  "last_updated": 1609866247,
+  "ttl": 0,
+  "version": "2.1",
+  "data": {
+    "plans": [
+      {
+        "plan_id": "plan2",
+        "url": "https://www.example.com/pricing",
+        "name": "One-Way",
+        "currency": "USD",
+        "price": 2,
+        "is_taxable": false,
+        "description": "Single trip fare."
+      }
+    ]
+  }
+}

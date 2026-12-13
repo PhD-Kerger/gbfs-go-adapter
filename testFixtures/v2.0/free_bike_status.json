@@ -1,0 +1,21 @@
+{
+  "last_updated": 1609866247,
+  "ttl": 0,
+  "version": "2.0",
+  "data": {
+    "bikes": [
+      {
+        "bike_id": "ghi789",
+        "lat": 12.34,
+        "lon": 56.78,
+        "is_reserved": false,
+        "is_disabled": false,
+        "rental_uris": {
+          "android": "https://www.example.com/app?bid=ghi789&platform=android",
+          "ios": "https://www.example.com/app?bid=ghi789&platform=ios",
+          "web": "https://www.example.com/bikes/ghi789"
+        }
+      }
+    ]
+  }
+}
