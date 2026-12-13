@@ -23,7 +23,8 @@ type VehicleType struct {
 	vehicle_types_v22.VehicleType
 	// The capacity of the vehicle cargo space (excluding passengers), expressed in kilograms.
 	CargoLoadCapacity *uint64 `json:"cargo_load_capacity,omitempty"`
-	// Cargo volume available in the vehicle, expressed in liters.
+	// Cargo volume available in the vehicle, expressed in liters. For cars, it corresponds to the space between the boot
+	// floor, including the storage under the hatch, to the rear shelf in the trunk.
 	CargoVolumeCapacity *uint64 `json:"cargo_volume_capacity,omitempty"`
 	// The color of the vehicle. Added in v2.3.
 	Color *string `json:"color,omitempty"`
