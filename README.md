@@ -19,7 +19,7 @@ cd gbfs-go-adapter
 or you can use our Go module directly by adding it to your `go.mod` file:
 
 ```bash
-require github.com/PhDKerger/gbfs-go-adapter v0.6.0
+require github.com/PhDKerger/gbfs-go-adapter v0.7.0
 ```
 
 ## Usage
